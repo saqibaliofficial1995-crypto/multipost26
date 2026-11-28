@@ -59,6 +59,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-11-28T13:55:56.008455+00:00"
+    },
+    "1Sxq-K6RuNjSfW-7HcEo7cA-mSK8fSX0J": {
+      "name": "The 07 Most Adorable Baby Animals Ever Caught on Camera #Shorts #BabyAnimals #CuteAnimals #ViralShorts #AnimalLovers.mp4",
+      "yt_id": "uwZwi4gdc1s",
+      "yt_url": "https://youtu.be/uwZwi4gdc1s",
+      "title": "Animals having a sudden moment of clarity",
+      "topic": "Cute animal moments",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#animals",
+        "#cute"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-11-28T22:43:50.299721+00:00"
     }
   },
   "history": [
@@ -93,6 +108,14 @@
       "topic": "Farm and Wildlife",
       "drive_removal": "unlinked",
       "timestamp": "2026-11-28T13:55:56.008455+00:00"
+    },
+    {
+      "drive_id": "1Sxq-K6RuNjSfW-7HcEo7cA-mSK8fSX0J",
+      "yt_id": "uwZwi4gdc1s",
+      "title": "Animals having a sudden moment of clarity",
+      "topic": "Cute animal moments",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-11-28T22:43:50.299721+00:00"
     }
   ]
 }
