@@ -44,6 +44,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-11-28T00:24:02.692391+00:00"
+    },
+    "1OybTmOoYP22JwgAawZQ3i0LZDWguYgsm": {
+      "name": "The 07 Bravest Animals Ever Caught on Camera #Shorts #BraveAnimals #HeroAnimals #CuteAnimals #ViralShorts.mp4",
+      "yt_id": "ZnSajF6zGMM",
+      "yt_url": "https://youtu.be/ZnSajF6zGMM",
+      "title": "The cat that guards the farm like a pro",
+      "topic": "Farm and Wildlife",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#farmcat",
+        "#wildlife"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-11-28T13:55:56.008455+00:00"
     }
   },
   "history": [
@@ -70,6 +85,14 @@
       "topic": "Animal Intelligence",
       "drive_removal": "unlinked",
       "timestamp": "2026-11-28T00:24:02.692391+00:00"
+    },
+    {
+      "drive_id": "1OybTmOoYP22JwgAawZQ3i0LZDWguYgsm",
+      "yt_id": "ZnSajF6zGMM",
+      "title": "The cat that guards the farm like a pro",
+      "topic": "Farm and Wildlife",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-11-28T13:55:56.008455+00:00"
     }
   ]
 }
