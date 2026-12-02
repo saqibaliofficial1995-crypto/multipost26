@@ -134,6 +134,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-01T07:38:28.744728+00:00"
+    },
+    "1dQZPqW9xv3q0se6dcF-mt2AnsjvX-6gi": {
+      "name": "The 07 Most Heroic Dogs Ever Caught on Camera #Shorts #HeroDogs #DogLovers #CuteAnimals #ViralShorts.mp4",
+      "yt_id": "uOIkxmtEnIU",
+      "yt_url": "https://youtu.be/uOIkxmtEnIU",
+      "title": "This dog's rescue will make you cry",
+      "topic": "Animal Rescue",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#dogrescue",
+        "#animalrescue"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-02T08:31:08.272341+00:00"
     }
   },
   "history": [
@@ -208,6 +223,14 @@
       "topic": "Dolphin intelligence",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-01T07:38:28.744728+00:00"
+    },
+    {
+      "drive_id": "1dQZPqW9xv3q0se6dcF-mt2AnsjvX-6gi",
+      "yt_id": "uOIkxmtEnIU",
+      "title": "This dog's rescue will make you cry",
+      "topic": "Animal Rescue",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-02T08:31:08.272341+00:00"
     }
   ]
 }
