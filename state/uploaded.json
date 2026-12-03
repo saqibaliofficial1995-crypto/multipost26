@@ -149,6 +149,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-02T08:31:08.272341+00:00"
+    },
+    "1mm48BjOjBER3kVyiIrZUQsd2Nx3Qv2nF": {
+      "name": "The 07 Most Loyal Animals Ever Caught on Camera #Shorts #LoyalAnimals #AnimalLovers #CuteAnimals #ViralShorts.mp4",
+      "yt_id": "it62in8km90",
+      "yt_url": "https://youtu.be/it62in8km90",
+      "title": "Animals reacting to the unexpected!",
+      "topic": "funny animal reactions",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#funnyanimals",
+        "#viral"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-03T13:08:36.688833+00:00"
     }
   },
   "history": [
@@ -231,6 +246,14 @@
       "topic": "Animal Rescue",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-02T08:31:08.272341+00:00"
+    },
+    {
+      "drive_id": "1mm48BjOjBER3kVyiIrZUQsd2Nx3Qv2nF",
+      "yt_id": "it62in8km90",
+      "title": "Animals reacting to the unexpected!",
+      "topic": "funny animal reactions",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-03T13:08:36.688833+00:00"
     }
   ]
 }
