@@ -179,6 +179,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-04T09:08:18.957424+00:00"
+    },
+    "1sV4pJfN_bf42G2XUmIj9OASyXwQ8FibC": {
+      "name": "The 07 Most Unbelievable Animal Journeys Ever Caught on Camera #Shorts #AnimalJourneys #WildAnimals #CuteAnimals #ViralShorts.mp4",
+      "yt_id": "zcekSBSQz6k",
+      "yt_url": "https://youtu.be/zcekSBSQz6k",
+      "title": "The journey that brings them home...",
+      "topic": "Nature and Homecoming",
+      "tags_count": 13,
+      "hashtags": [
+        "#shorts",
+        "#nature",
+        "#homecoming"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-04T19:38:49.687307+00:00"
     }
   },
   "history": [
@@ -277,6 +292,14 @@
       "topic": "Cat and chickens",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-04T09:08:18.957424+00:00"
+    },
+    {
+      "drive_id": "1sV4pJfN_bf42G2XUmIj9OASyXwQ8FibC",
+      "yt_id": "zcekSBSQz6k",
+      "title": "The journey that brings them home...",
+      "topic": "Nature and Homecoming",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-04T19:38:49.687307+00:00"
     }
   ]
 }
