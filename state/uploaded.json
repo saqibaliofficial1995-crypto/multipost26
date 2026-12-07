@@ -254,6 +254,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-06T23:06:13.869789+00:00"
+    },
+    "1JSXCQlkgTMKlA4fVEHJdEZXfAl0rrG-s": {
+      "name": "The 07 Most Amazing Animals With Hidden Talents Ever Caught on Camera #Shorts #AnimalTalents #TalentedAnimals #CuteAnimals #ViralShorts.mp4",
+      "yt_id": "CbtSPKuzNFk",
+      "yt_url": "https://youtu.be/CbtSPKuzNFk",
+      "title": "Smartest animals you never knew existed",
+      "topic": "animal intelligence",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#animals",
+        "#smartanimals"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-07T16:43:54.603498+00:00"
     }
   },
   "history": [
@@ -392,6 +407,14 @@
       "topic": "funny animal jobs",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-06T23:06:13.869789+00:00"
+    },
+    {
+      "drive_id": "1JSXCQlkgTMKlA4fVEHJdEZXfAl0rrG-s",
+      "yt_id": "CbtSPKuzNFk",
+      "title": "Smartest animals you never knew existed",
+      "topic": "animal intelligence",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-07T16:43:54.603498+00:00"
     }
   ]
 }
