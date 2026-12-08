@@ -284,6 +284,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-08T05:34:18.020949+00:00"
+    },
+    "1MsKRn5nc2ZGXQc_XWfkvoS7ob92sGZLv": {
+      "name": "The 07 Most Amazing Animals That Love Music Ever Caught on Camera #Shorts #AnimalsLoveMusic #MusicAnimals #FunnyAnimals #ViralShorts.mp4",
+      "yt_id": "QYHjObNAwsY",
+      "yt_url": "https://youtu.be/QYHjObNAwsY",
+      "title": "Wait for the cat to start playing...",
+      "topic": "Pet music",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#pets",
+        "#animals"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-08T22:15:04.012282+00:00"
     }
   },
   "history": [
@@ -438,6 +453,14 @@
       "topic": "Animals in snow",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-08T05:34:18.020949+00:00"
+    },
+    {
+      "drive_id": "1MsKRn5nc2ZGXQc_XWfkvoS7ob92sGZLv",
+      "yt_id": "QYHjObNAwsY",
+      "title": "Wait for the cat to start playing...",
+      "topic": "Pet music",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-08T22:15:04.012282+00:00"
     }
   ]
 }
