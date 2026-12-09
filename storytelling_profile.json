@@ -14,5 +14,30 @@
   "watermark": "@happypetlife",
   "original_audio_volume": 0.16,
   "voiceover_volume": 1.28,
-  "style": "Read aloud in a joyful, friendly, expressive woman's voice with lively Shorts storytelling charm:"
+  "style": "Read aloud in a joyful, friendly, expressive woman's voice with lively Shorts storytelling charm:",
+  "visual": {
+    "style_label": "Joyful Underline \u2022 Ubuntu Spring Green (Lower)",
+    "caption_mode": "clean_underline",
+    "font_name": "Ubuntu",
+    "font_size": 56,
+    "primary_color": "&H00FFFFFF&",
+    "highlight_color": "&H0066FF99&",
+    "outline_color": "&H0008180C&",
+    "bold": true,
+    "italic": false,
+    "border_style": 1,
+    "outline": 5,
+    "shadow": 2,
+    "alignment": 2,
+    "margin_v": 390,
+    "margin_lr": 90,
+    "text_case": "title",
+    "words_per_chunk": 3,
+    "max_chars": 23,
+    "watermark": "Happy Pet Life",
+    "wm_align": 9,
+    "wm_margin_v": 135,
+    "wm_margin_lr": 55,
+    "wm_size": 28
+  }
 }
