@@ -1,0 +1,18 @@
+{
+  "enabled": true,
+  "channel_num": 26,
+  "name": "Happy Pet Life",
+  "niche": "Cute Animals & Pet Moments",
+  "voice": "Sadachbia",
+  "gender": "Female",
+  "pitch": 1.01,
+  "tempo": 1.06,
+  "studio_eq": true,
+  "color": "&H0066FF99&",
+  "color_name": "Spring Green",
+  "font_size": 60,
+  "watermark": "@happypetlife",
+  "original_audio_volume": 0.16,
+  "voiceover_volume": 1.28,
+  "style": "Read aloud in a joyful, friendly, expressive woman's voice with lively Shorts storytelling charm:"
+}
