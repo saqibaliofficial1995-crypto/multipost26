@@ -1,0 +1,45 @@
+{
+  "channel_id": "UC4AfL5v9guva-uWuAq-nGdQ",
+  "channel_title": "Happy Pet Life",
+  "start_date": "2026-12-07",
+  "end_date": "2026-12-14",
+  "metrics": {
+    "kind": "youtubeAnalytics#resultTable",
+    "columnHeaders": [
+      {
+        "name": "views",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "estimatedMinutesWatched",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "averageViewDuration",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "subscribersGained",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "subscribersLost",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      }
+    ],
+    "rows": [
+      [
+        5757,
+        7362,
+        128,
+        52,
+        3
+      ]
+    ]
+  }
+}
